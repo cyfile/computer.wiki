@@ -1,3 +1,12 @@
+        <DT><H3 ADD_DATE="1463363525" LAST_MODIFIED="1490717698">vc++</H3>
+        <DL><p>
+            <DT><A HREF="http://blog.163.com/hao_dsliu/blog/static/13157890820144521436594/" ADD_DATE="1468987857">Window Hook 技术详解 - Howie的日志 - 网易博客</A>
+            <DT><A HREF="https://github.com/azzvx/gogotester/blob/2.3/GoGo%20Tester/Program.cs" ADD_DATE="1488875349">gogotester/Program.cs at 2.3 · azzvx/gogotester</A>
+            <DT><A HREF="http://www.cheatengine.org/downloads.php" ADD_DATE="1486737763">Cheat Engine</A>
+            <DT><A HREF="https://www.youtube.com/watch?v=0oB3UB0feJ8&list=PLFKiB7Y3DgZqw1TYrG304gHJ-VW83EJUM&index=62" ADD_DATE="1466407327">Windows API開發入門 62 枚舉進程 1 - YouTube</A>
+            <DT><A HREF="https://www.baidu.com/s?ie=utf-8&wd=WINDOWS+API+%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1" ADD_DATE="1466421008">WINDOWS API 程序设计_百度搜索</A>
+        </DL><p>
+
 <DT><H3 ADD_DATE="1491797188" LAST_MODIFIED="0">win32</H3>
         <DL><p>
             <DT><A HREF="http://bbs.csdn.net/topics/390090123" ADD_DATE="1480248889" ICON="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABgklEQVQ4jcWTTy8DYRDGf9PubruEEFai2sSfkDRt4s9hL+Li6lu4IeFrOOMbkLhIHNzFzcWlEkoPKpGgSLuCpNXV12FrdW2ExMEcJpl35nneZ955R44QxR8s8hcwgBY+Ur4XQE8kMJIpxDRRbp23cplasYiq1r4jAHNykr6FBTrn5tD7+0P5t0eHXHfPVwJFxDRJrq3ROz8PIt+IVtSvb8ItiKYxsrdHx+ysn3R2dylvb1M9zdN4fkLiJvpAgmhHZ5jAWlwKgK9Wlrlb30AIKqkVCoFYPsaYPs5hZrNe0cUFJ6OjKKVCBF/NH2M8nQ7c4oF/Np+g4ThNTR6ZaBq/+WE+QWVnp4kXYoODDG1tYiSTKBQ0PSgi8ZgfQcsbRLu6GDvYp218witVCpTitXhJ/eEe0TR0y6JeKnFm257UVgWuU+F8eobb1VXcSrlJLxjDQ7TbNm1TU+ipFG6pFGhNPpepRZZh0G7bxDMZNMtColEa1Rru/R0vh4dU83lfgfz7Nr4Doo6Dci0l0QIAAAAASUVORK5CYII=">★☆ C-C++学习规划与发展指引（献给需要帮助的坛友）☆★-CSDN论坛-CSDN.NET-中国最大的IT技术社区</A>
