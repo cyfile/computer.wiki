@@ -1,5 +1,3 @@
-<TITLE>Bookmarks</TITLE>
-<H1>Bookmarks</H1>
 <DL><p>
     <DT><H3 ADD_DATE="1491797165" LAST_MODIFIED="0" PERSONAL_TOOLBAR_FOLDER="true">书签栏</H3>
     <DL><p>
