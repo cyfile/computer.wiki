@@ -1,5 +1,4 @@
 <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<TITLE>Bookmarks</TITLE>
         <DT><H3 ADD_DATE="1466690312" LAST_MODIFIED="1466753886">stock</H3>
         <DL><p>
             <DT><A HREF="http://www.cnblogs.com/seacryfly/articles/stock.html" ADD_DATE="1466690277">获取历史和实时股票数据接口 - 天在天涯 - 博客园</A>
